@@ -6,7 +6,7 @@ Nino Dispatch is an AI phone receptionist for local service businesses — plumb
 
 ## Pricing
 
-$297 a month, no setup fee, cancel anytime, and a 30-day money-back guarantee on the first month. The [refund policy](https://ninodispatch.com/refund-policy.html) is on the site.
+First 2 weeks free, then $97 a month (founding customer price for the first 10 shops), no setup fee, cancel anytime, and a 30-day money-back guarantee on the first payment after the free 2 weeks. The [refund policy](https://ninodispatch.com/refund-policy.html) is on the site.
 
 ## How it works
 
